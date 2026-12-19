@@ -1,5 +1,9 @@
 # DR-DK-MEMORY-VAULT
 
+## Current scope
+
+This repository currently contains documentation only. Its name and architecture references do not establish a live memory-storage service, encryption implementation, access-control enforcement, or operational backup.
+
 ---
 
 ## TRTT Voyage Cosmic GitOps Crown
